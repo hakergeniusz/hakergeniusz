@@ -30,6 +30,12 @@ I don't write code for your repo - I write prompts that do (don't expect me to w
 
 <p align="center"><sub>Daily token usage from my <img src="pi-logo.svg" height="14" alt="Pi logo"> <a href="https://github.com/earendil-works/pi">Pi coding agent</a>, <a href="https://claude.com/claude-code">Claude Code</a>, <a href="https://zcode.z.ai">ZCode</a>, <a href="https://github.com/QwenLM/qwen-code">Qwen Code</a>, <a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a>, <a href="https://opencode.ai">OpenCode</a> and <a href="https://github.com/openai/codex">Codex CLI</a>, rendered from local telemetry.</sub></p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hakergeniusz/hakergeniusz/data/token-chart.svg" width="700" alt="Day-by-day token usage: cumulative total and tokens per day since tracking began, progress toward 1 trillion tokens">
+</p>
+
+<p align="center"><sub>Same burn, day by day since tracking began: bars are tokens per day (dashed line = 30-day average, hover for per-day numbers), the line above is the running total. Goal: 1 trillion tokens - progress bar up top.</sub></p>
+
 <br/>
 
 <h3 align="center"><code>$ gh stats</code></h3>
